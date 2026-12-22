@@ -174,7 +174,7 @@ export default function MemberRegisterModal({
                 </div>
                 <div className="rounded-xl bg-white px-3 py-2">
                   <span className="text-[11px] text-gray-500">적립 스탬프</span>
-                  <p className="font-extrabold text-violet-700">☕ {doneInfo.stamps}/10개</p>
+                  <p className="font-extrabold text-violet-700">🌸 {doneInfo.stamps}/10개</p>
                 </div>
               </div>
               <div className="mt-2.5 flex flex-wrap items-center gap-1.5">

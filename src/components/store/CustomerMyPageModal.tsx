@@ -7,7 +7,7 @@ import {
   Gift,
   ShoppingBag,
   Coins,
-  Coffee,
+  Sparkles,
   TicketPercent,
   Eye,
   EyeOff,
@@ -434,7 +434,7 @@ export default function CustomerMyPageModal({
                   </div>
                   <div className="rounded-2xl border border-violet-200 bg-violet-50/70 p-4">
                     <div className="flex items-center gap-1.5 text-xs font-bold text-violet-800">
-                      <Coffee className="h-4 w-4 text-violet-600" />
+                      <Sparkles className="h-4 w-4 text-violet-600" />
                       디지털 단골 스탬프
                     </div>
                     <p className="mt-1.5 text-2xl font-extrabold text-violet-950">

@@ -61,11 +61,16 @@ export function parseDotEnvFile(): Partial<EnvKeysConfig> & Record<string, strin
   }
 }
 
+function normalizeSupabaseUrl(raw: string): string {
+  return raw.trim().replace(/\/rest\/v1\/?$/i, '').replace(/\/+$/, '');
+}
+
 export function getEffectiveEnvKeys(): EnvKeysConfig {
   const fileVars = parseDotEnvFile();
   return {
-    NEXT_PUBLIC_SUPABASE_URL:
-      fileVars.NEXT_PUBLIC_SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || '',
+    NEXT_PUBLIC_SUPABASE_URL: normalizeSupabaseUrl(
+      fileVars.NEXT_PUBLIC_SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || ''
+    ),
     NEXT_PUBLIC_SUPABASE_ANON_KEY:
       fileVars.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '',
     SUPABASE_SERVICE_ROLE_KEY:
