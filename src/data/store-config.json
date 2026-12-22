@@ -1,0 +1,234 @@
+{
+  "brand": {
+    "name": "쉬즈메이 (SHE'S MAY)",
+    "slogan": "당신의 전성기는 지금부터 · Your Prime Starts Now",
+    "category": "프리미엄 여성 라이프스타일",
+    "layoutStyle": "editorial",
+    "primaryColor": "#8E4455",
+    "heroBadge": "SHE'S MAY · YOUR PRIME STARTS NOW",
+    "heroTitle": "당신의 전성기는 지금부터,\n지금의 내가 가장 아름답도록",
+    "heroSubtitle": "일 년 중 가장 싱그럽고 아름다운 계절 5월(MAY)처럼.\n가슴 리프팅과 체형 보정 이너웨어부터 의류, 화장품, 바디케어까지—\n여성의 가장 아름다운 순간을 과거가 아닌 지금으로 완성합니다.",
+    "heroImage": "/images/shesmay/hero.png",
+    "ctaText": "시그니처 컬렉션 보기",
+    "productSectionBadge": "SHE'S MAY SIGNATURE COLLECTION",
+    "productSectionTitle": "지금의 나를 가장 아름답게, 시그니처 라인업",
+    "productSectionSubtitle": "Beautiful as You Are · 리프팅 란제리 · 체형 보정웨어 · 바디케어 · 코스메틱",
+    "navLabels": {
+      "products": "COLLECTION",
+      "usp": "SIGNATURE",
+      "about": "PHILOSOPHY",
+      "photoReviews": "REVIEW",
+      "community": "LOUNGE"
+    }
+  },
+  "products": [
+    {
+      "id": "prod-sm1",
+      "badge": "BEST 1위",
+      "categoryTag": "리프팅 란제리",
+      "name": "메이 실루엣 3D 리프팅 심리스 브라",
+      "summary": "가슴 처짐과 옆구리 군살을 부드럽게 감싸 올리는 무압박 입체 리프팅 설계",
+      "description": "와이어 없이도 입체 몰드와 사이드 서포트 패널이 바스트 라인을 안정적으로 끌어올려 착용하는 순간 더 젊고 우아한 실루엣을 완성합니다.",
+      "originalPrice": 78000,
+      "price": 59000,
+      "imageUrl": "/images/shesmay/product-lingerie.png",
+      "inStock": true
+    },
+    {
+      "id": "prod-sm2",
+      "badge": "실루엣 완성",
+      "categoryTag": "체형 보정웨어",
+      "name": "프라임 스컬프트 실크 블렌드 보정 캐미솔",
+      "summary": "복부·허리 라인을 매끄럽게 정돈하면서 하루 종일 편안한 데일리 쉐이핑 웨어",
+      "description": "답답한 압박 대신 실크 블렌드 통기 원단과 인체공학 텐션 존이 겉옷 위 라인을 자연스럽고 단정하게 살려 줍니다.",
+      "originalPrice": 92000,
+      "price": 74000,
+      "imageUrl": "/images/shesmay/product-apparel.png",
+      "inStock": true
+    },
+    {
+      "id": "prod-sm3",
+      "badge": "탄력 집중케어",
+      "categoryTag": "바디케어",
+      "name": "메이 블룸 바스트 & 데콜테 퍼밍 바디크림",
+      "summary": "탄력이 저하된 바스트·넥·바디 라인에 깊은 탄력감과 은은한 5월의 플로럴 향",
+      "description": "식물성 펩타이드와 보습 오일이 건조하고 힘없는 피부 결을 매끄럽게 케어하며 매일 저녁 나만의 우아한 리추얼을 선사합니다.",
+      "originalPrice": 68000,
+      "price": 52000,
+      "imageUrl": "/images/shesmay/product-bodycare.png",
+      "inStock": true
+    },
+    {
+      "id": "prod-sm4",
+      "badge": "광채 리프팅",
+      "categoryTag": "코스메틱",
+      "name": "에이지리스 메이 글로우 탄력 앰플 (50ml)",
+      "summary": "거울 앞 설렘을 되찾아 주는 맑은 윤기와 밀도 탄력 집중 스킨케어 세럼",
+      "description": "시간이 흐를수록 얇아지고 푸석해지기 쉬운 피부에 산뜻하게 스며들어 맑고 당당한 본연의 빛을 깨워 줍니다.",
+      "originalPrice": 86000,
+      "price": 69000,
+      "imageUrl": "/images/shesmay/product-cosmetic.png",
+      "inStock": true
+    }
+  ],
+  "sections": {
+    "about": {
+      "enabled": true,
+      "badge": "BRAND PHILOSOPHY · SHE'S MAY",
+      "title": "여성의 전성기를 과거가 아닌 현재로,\n지금의 내가 가장 아름답도록",
+      "description": "여성의 전성기는 특정한 나이에 머물러 있지 않습니다.\n시간이 흐르며 몸은 변하지만, 아름다워지고 싶은 마음에는 나이가 없습니다.\n\n우리는 나이가 들수록 아름다움을 포기해야 한다는 세상의 고정관념에 질문을 던집니다.\n편안함을 위해 아름다움을 포기하지 않아도,\n아름다움을 위해 불편함을 감수하지 않아도 되는 삶.\n\n쉬즈메이는 여성의 변화하는 몸과 일상을 깊이 이해하고, 그동안 당연하게 여겨졌던 불편함과 고민을 더 나은 제품으로 해결합니다.\n더 아름다운 실루엣, 더 탄력 있는 모습, 거울 앞에서 다시 느끼는 설렘과 당당한 자신감까지.\n\n단순히 제품을 판매하는 것을 넘어, 여성이 자신의 아름다움을 되찾고 삶의 새로운 전성기를 맞이할 수 있도록 돕는 것이 쉬즈메이의 철학입니다.\n\n여성의 전성기를 과거가 아닌 현재로. SHE'S MAY",
+      "imageUrl": "/images/shesmay/about-philosophy.png",
+      "stats": [
+        {
+          "label": "실루엣 만족도",
+          "value": "98.7%"
+        },
+        {
+          "label": "재구매·추천율",
+          "value": "94.2%"
+        },
+        {
+          "label": "인체공학 피팅 테스트",
+          "value": "1,200회+"
+        }
+      ]
+    },
+    "usp": {
+      "enabled": true,
+      "title": "쉬즈메이가 지켜내는 세 가지 기준",
+      "subtitle": "편안함을 위해 아름다움을 포기하지 않아도, 아름다움을 위해 불편함을 감수하지 않아도 되는 삶",
+      "items": [
+        {
+          "icon": "Sparkles",
+          "title": "변화하는 신체를 이해한 리프팅 설계",
+          "desc": "가슴 처짐, 옆구리 군살, 탄력 저하 등 나이에 따른 신체 변화를 정밀하게 분석해 착용하는 순간 젊고 아름다운 실루엣을 완성합니다."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "편안함·기능성·세련된 디자인의 균형",
+          "desc": "조임과 불편함을 덜어낸 부드러운 소재에 확실한 체형 보정 기능과 우아한 디자인을 담아 매일 손이 가는 완성도를 구현합니다."
+        },
+        {
+          "icon": "HeartHandshake",
+          "title": "자신감을 채우는 프리미엄 라이프스타일",
+          "desc": "속옷을 넘어 의류, 화장품, 바디케어까지 하나의 결로 연결하여 거울 앞 설렘과 여성의 당당한 전성기를 함께 만듭니다."
+        }
+      ]
+    },
+    "reviews": {
+      "enabled": true,
+      "title": "거울 앞 설렘을 되찾은 고객 후기",
+      "subtitle": "편안함과 실루엣의 변화를 직접 경험한 분들의 진솔한 이야기입니다.",
+      "items": [
+        {
+          "id": "rev-sm1",
+          "author": "김*연님 (40대)",
+          "tag": "리프팅 심리스 브라",
+          "rating": 5,
+          "content": "와이어가 없는데도 가슴 라인이 자연스럽게 올라가고 옆구리 군살까지 매끈하게 정리돼요. 하루 종일 답답함이 없어 서랍 속 속옷을 전부 바꿨습니다."
+        },
+        {
+          "id": "rev-sm2",
+          "author": "박*희님 (50대)",
+          "tag": "실크 블렌드 보정 캐미솔",
+          "rating": 5,
+          "content": "보정 속옷은 숨 막힌다는 편견이 완전히 사라졌어요. 얇은 블라우스 안에 입어도 핏이 정말 단정하고 우아해서 외출할 때 자신감이 생깁니다."
+        },
+        {
+          "id": "rev-sm3",
+          "author": "이*진님 (30대 후반)",
+          "tag": "퍼밍 바디크림 & 앰플",
+          "rating": 5,
+          "content": "샤워 후 바디크림과 앰플로 케어하는 시간이 하루 중 가장 행복한 순간이 되었어요. 은은한 5월의 꽃향기와 탄탄해지는 피부 결이 마음에 쏙 듭니다."
+        }
+      ]
+    },
+    "photoReviews": {
+      "enabled": true,
+      "badge": "REAL SILHOUETTE ARCHIVE",
+      "title": "쉬즈메이 뮤즈들의 리얼 후기",
+      "subtitle": "당신의 가장 아름다운 오늘을 함께 기록한 포토 리뷰입니다.",
+      "items": [
+        {
+          "id": "prsm-1",
+          "author": "정*영님",
+          "productName": "메이 실루엣 3D 리프팅 심리스 브라",
+          "rating": 5,
+          "imageUrl": "/images/shesmay/product-lingerie.png",
+          "content": "샴페인 로즈 컬러가 피부 톤과 자연스럽게 어우러지고, 입는 순간 바스트 라인이 확 살아나요.",
+          "likes": 64,
+          "createdAt": "2026-12-18"
+        },
+        {
+          "id": "prsm-2",
+          "author": "최*은님",
+          "productName": "프라임 스컬프트 실크 블렌드 보정 캐미솔",
+          "rating": 5,
+          "imageUrl": "/images/shesmay/product-apparel.png",
+          "content": "소재가 실크처럼 부드럽고 복부 라인이 자연스럽게 정돈돼서 자켓 이너로 매일 손이 가요.",
+          "likes": 48,
+          "createdAt": "2026-12-15"
+        },
+        {
+          "id": "prsm-3",
+          "author": "한*미님",
+          "productName": "메이 블룸 바스트 & 데콜테 퍼밍 바디크림",
+          "rating": 5,
+          "imageUrl": "/images/shesmay/product-bodycare.png",
+          "content": "끈적임 없이 매끄럽게 흡수되면서 데콜테 라인에 은은한 윤기가 돌아 만족도가 정말 높습니다.",
+          "likes": 53,
+          "createdAt": "2026-12-12"
+        },
+        {
+          "id": "prsm-4",
+          "author": "송*아님",
+          "productName": "에이지리스 메이 글로우 탄력 앰플 (50ml)",
+          "rating": 5,
+          "imageUrl": "/images/shesmay/product-cosmetic.png",
+          "content": "아침에 거울 볼 때 피부 결이 한결 탱탱하고 맑아 보여서 주변에서 요즘 얼굴 좋아졌다는 말을 자주 들어요.",
+          "likes": 41,
+          "createdAt": "2026-12-09"
+        }
+      ]
+    },
+    "community": {
+      "enabled": true,
+      "badge": "PRIVATE LOUNGE",
+      "title": "쉬즈메이 프라이빗 라운지 · 1:1 사이즈 상담",
+      "subtitle": "체형별 사이즈 추천, 브랜드 소식, 고객님들만의 뷰티·라이프스타일 팁을 나누는 공간입니다.",
+      "enableFreeBoard": true,
+      "enableNotice": true,
+      "enableQna": true
+    },
+    "faq": {
+      "enabled": true,
+      "title": "자주 묻는 질문 (FAQ)",
+      "items": [
+        {
+          "id": "faq-sm1",
+          "question": "나에게 맞는 브라·보정웨어 사이즈는 어떻게 선택하나요?",
+          "answer": "프라이빗 라운지 Q&A 게시판에 평소 착용 사이즈와 고민 부위(가슴 처짐, 옆구리 군살, 복부 압박 등)를 남겨주시면 전담 피팅 매니저가 가장 편안하고 리프팅 효과가 좋은 사이즈를 1:1로 추천해 드립니다."
+        },
+        {
+          "id": "faq-sm2",
+          "question": "리프팅 이너웨어의 탄력과 모양을 오래 유지하는 세탁법이 있나요?",
+          "answer": "3D 입체 몰드와 기능성 원단 보호를 위해 미온수에 중성세제로 가볍게 손세탁해 주시고, 그늘에서 형태를 정돈해 자연 건조하시는 것을 권장합니다."
+        },
+        {
+          "id": "faq-sm3",
+          "question": "배송 일정과 사이즈 교환 절차가 궁금합니다.",
+          "answer": "평일 오후 2시 이전 결제 완료 건은 당일 출고되며, 수령 후 7일 이내(택 미제거·실내 시착 기준) 사이즈 1회 무료 교환을 지원해 드립니다."
+        }
+      ]
+    }
+  },
+  "company": {
+    "companyName": "쉬즈메이 (SHE'S MAY)",
+    "ceoName": "대표자명 입력",
+    "businessNumber": "000-00-00000",
+    "phone": "02-0000-0505",
+    "address": "서울특별시 강남구 (상세 주소는 관리자 설정에서 변경 가능합니다)",
+    "hours": "평일 10:00 - 18:00 (주말·공휴일 휴무)",
+    "instagram": "@shesmay_official"
+  }
+}
